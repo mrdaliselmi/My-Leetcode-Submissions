@@ -70,6 +70,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0031-next-permutation](https://github.com/mrdaliselmi/My-Leetcode-Submissions/tree/main/0031-next-permutation/) | Medium |
 | [0075-sort-colors](https://github.com/mrdaliselmi/My-Leetcode-Submissions/tree/main/0075-sort-colors/) | Medium |
 | [0125-valid-palindrome](https://github.com/mrdaliselmi/My-Leetcode-Submissions/tree/main/0125-valid-palindrome/) | Easy |
+| [0148-sort-list](https://github.com/mrdaliselmi/My-Leetcode-Submissions/tree/main/0148-sort-list/) | Medium |
 | [0283-move-zeroes](https://github.com/mrdaliselmi/My-Leetcode-Submissions/tree/main/0283-move-zeroes/) | Easy |
 | [0658-find-k-closest-elements](https://github.com/mrdaliselmi/My-Leetcode-Submissions/tree/main/0658-find-k-closest-elements/) | Medium |
 | [0876-middle-of-the-linked-list](https://github.com/mrdaliselmi/My-Leetcode-Submissions/tree/main/0876-middle-of-the-linked-list/) | Easy |
@@ -236,6 +237,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0024-swap-nodes-in-pairs](https://github.com/mrdaliselmi/My-Leetcode-Submissions/tree/main/0024-swap-nodes-in-pairs/) | Medium |
 | [0146-lru-cache](https://github.com/mrdaliselmi/My-Leetcode-Submissions/tree/main/0146-lru-cache/) | Medium |
+| [0148-sort-list](https://github.com/mrdaliselmi/My-Leetcode-Submissions/tree/main/0148-sort-list/) | Medium |
 | [0328-odd-even-linked-list](https://github.com/mrdaliselmi/My-Leetcode-Submissions/tree/main/0328-odd-even-linked-list/) | Medium |
 | [0876-middle-of-the-linked-list](https://github.com/mrdaliselmi/My-Leetcode-Submissions/tree/main/0876-middle-of-the-linked-list/) | Easy |
 ## Divide and Conquer
@@ -244,6 +246,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0053-maximum-subarray](https://github.com/mrdaliselmi/My-Leetcode-Submissions/tree/main/0053-maximum-subarray/) | Medium |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/mrdaliselmi/My-Leetcode-Submissions/tree/main/0105-construct-binary-tree-from-preorder-and-inorder-traversal/) | Medium |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/mrdaliselmi/My-Leetcode-Submissions/tree/main/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
+| [0148-sort-list](https://github.com/mrdaliselmi/My-Leetcode-Submissions/tree/main/0148-sort-list/) | Medium |
 | [0191-number-of-1-bits](https://github.com/mrdaliselmi/My-Leetcode-Submissions/tree/main/0191-number-of-1-bits/) | Easy |
 | [0973-k-closest-points-to-origin](https://github.com/mrdaliselmi/My-Leetcode-Submissions/tree/main/0973-k-closest-points-to-origin/) | Medium |
 ## Geometry
@@ -255,6 +258,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0049-group-anagrams](https://github.com/mrdaliselmi/My-Leetcode-Submissions/tree/main/0049-group-anagrams/) | Medium |
 | [0075-sort-colors](https://github.com/mrdaliselmi/My-Leetcode-Submissions/tree/main/0075-sort-colors/) | Medium |
+| [0148-sort-list](https://github.com/mrdaliselmi/My-Leetcode-Submissions/tree/main/0148-sort-list/) | Medium |
 | [0268-missing-number](https://github.com/mrdaliselmi/My-Leetcode-Submissions/tree/main/0268-missing-number/) | Easy |
 | [0621-task-scheduler](https://github.com/mrdaliselmi/My-Leetcode-Submissions/tree/main/0621-task-scheduler/) | Medium |
 | [0658-find-k-closest-elements](https://github.com/mrdaliselmi/My-Leetcode-Submissions/tree/main/0658-find-k-closest-elements/) | Medium |
@@ -412,4 +416,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0022-generate-parentheses](https://github.com/mrdaliselmi/My-Leetcode-Submissions/tree/main/0022-generate-parentheses/) | Medium |
+## Merge Sort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0148-sort-list](https://github.com/mrdaliselmi/My-Leetcode-Submissions/tree/main/0148-sort-list/) | Medium |
 <!---LeetCode Topics End-->
